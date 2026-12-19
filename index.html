@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f8">
+  <meta name="description" content="A personal profile for Garima Kumari, associate software engineer focused on AI, frontend development, and automation.">
+  <title>Garima Kumari - Associate Software Engineer</title>
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <main class="shell">
+    <header class="topbar">
+      <div class="wordmark"><span class="mark" aria-hidden="true">G<span class="mark-slash">/</span>K</span><span>Personal portfolio</span></div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Switch theme">
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        <span class="theme-label" id="themeLabel">Light mode</span>
+      </button>
+    </header>
+    <article class="card" aria-labelledby="profileName">
+      <div class="cover" aria-hidden="true"><span class="cover-note">Building with intention / 2026</span></div>
+      <div class="content">
+        <div class="identity-row">
+          <div class="avatar" aria-label="Profile initials GK" role="img">GK</div>
+          <div class="availability"><span class="status-dot" aria-hidden="true"></span>Open to opportunities</div>
+        </div>
+        <section class="intro" aria-label="Profile introduction">
+          <div>
+            <p class="eyebrow">Hello, I'm</p>
+            <h1 id="profileName">Garima Kumari</h1>
+            <p class="role">Associate Software Engineer</p>
+            <p class="bio">I build AI-powered products and polished software demos, combining thoughtful frontend work with reliable automation. From document intelligence to interactive walkthroughs, I make complex workflows clear and useful.</p>
+          </div>
+          <aside class="meta" aria-label="Profile details">
+            <div><p class="meta-label">Experience</p><p class="meta-value">MAQ Software / Jan 2025 - Sep 2026</p></div>
+            <div><p class="meta-label">Location</p><p class="meta-value">Greater Noida, India</p></div>
+            <div><p class="meta-label">Education</p><p class="meta-value">NIET / B.Tech, CSE (Data Science), 2022 - 2026</p></div>
+          </aside>
+        </section>
+        <section class="skills-block" aria-labelledby="skillsTitle">
+          <div class="section-heading"><h2 id="skillsTitle">Technical skills</h2><span>Selected skills / 03</span></div>
+          <div class="skills">
+            <span class="skill" tabindex="0"><span class="skill-mark" aria-hidden="true">TS</span>TypeScript</span>
+            <span class="skill" tabindex="0"><span class="skill-mark" aria-hidden="true">R</span>React.js</span>
+            <span class="skill" tabindex="0"><span class="skill-mark" aria-hidden="true">PW</span>Playwright</span>
+          </div>
+        </section>
+        <div class="bottom">
+          <div class="actions">
+            <a class="button primary" href="mailto:garimakumari2006@gmail.com?subject=Let%E2%80%99s%20connect&body=Hi%20Garima%2C%0A%0AI%E2%80%99d%20love%20to%20connect%20about%20an%20opportunity.%0A%0ABest%2C" aria-label="Email Garima Kumari about an opportunity">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Get in touch
+            </a>
+            <button class="button" id="copyEmail" type="button" aria-label="Copy Garima Kumari's email address">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg>Copy email
+            </button>
+            <a class="button" href="assets/Garima_Kumari_Resume_Latest.docx" download="Garima_Kumari_Resume_Latest.docx" aria-label="Download Garima Kumari resume document">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 16v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/></svg>Download resume
+            </a>
+          </div>
+          <div class="clock" aria-label="Current local time"><span class="clock-label">Local time / your device</span><time class="clock-time" id="localTime">--:--:--</time><span class="clock-zone" id="timeZone">EDT</span></div>
+        </div>
+      </div>
+    </article>
+    <footer class="footer"><span>Designed with care / 2026</span><span>AI products / thoughtful demos / reliable automation</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      <script src="script.js" defer></script>
+</body>
+</html>
+
+
+
+

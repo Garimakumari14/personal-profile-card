@@ -1,0 +1,8 @@
+﻿# Generated review files and exported deliverable bundles
+work/
+outputs/
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
